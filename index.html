@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>恐竜の空中散歩</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-screen">
+        <div id="score">0</div>
+        <div id="dino">
+    <img src="images/bird.png" id="dino-img">
+</div>
+        
+        <div id="start-screen" class="overlay">
+            <div class="modal">
+                <h1>空中散歩</h1>
+                <p>画面をタップしてジャンプ！<br>土管をよけて進もう</p>
+                <button onclick="startGame()">スタート</button>
+            </div>
+        </div>
+
+        <div id="result-screen" class="overlay" style="display: none;">
+            <div class="modal">
+                <h1>ゲームオーバー</h1>
+                <p style="font-size: 2rem;">スコア: <span id="final-score">0</span></p>
+                <button onclick="showStartScreen()">もういちど</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
